@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CENKO Privacy Policy</title>
+<style>
+:root{color-scheme:light;--bg:#f7f9fc;--text:#172033;--muted:#566079;--line:#d7deea;--band:#14284b;--on:#fff;--soft:#b9c8e6;--accent:#2b6cb0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111827;--text:#e5eaf4;--muted:#a6b0c6;--line:#2c374d;--band:#1b3563;--accent:#83b4ec}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 22px}
+header{background:var(--band);color:var(--on);padding:56px 0 44px}
+h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+header p{margin:14px 0 0;color:var(--soft);max-width:56ch}
+.keys{margin-top:28px;border:1px solid var(--soft);border-radius:8px;padding:14px 18px;color:var(--on)}
+section{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}
+h2{margin:0;font-size:1.05rem;line-height:1.5}
+section p,section ul{margin:0 0 12px}
+section :last-child{margin-bottom:0}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+code{background:var(--line);border-radius:4px;padding:1px 6px;font-size:.9em}
+footer{padding:26px 0 44px;color:var(--muted);font-size:.9rem}
+@media (max-width:640px){section{grid-template-columns:1fr;gap:10px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>CENKO Privacy Policy</h1>
+<p>What our crypto wallet bot for Fluxer stores, why it stores it, and how to have it deleted. Last updated December 29, 2026.</p>
+<p class="keys">CENKO works with public wallet addresses only. Never send it private keys, seed phrases or passwords.</p>
+</div>
+</header>
+
+<main class="wrap">
+<section>
+<h2>What we store</h2>
+<div><ul>
+<li><strong>Saved addresses:</strong> the name you choose, coin, public wallet address, your Fluxer user ID, date saved, and the community ID (or your user ID if saved in a DM).</li>
+<li><strong>Wallet watchers:</strong> community, channel and role IDs (or your user and DM channel IDs for personal alerts), coin and wallet address.</li>
+<li><strong>Sent alerts:</strong> IDs of announced transactions, linked to the community and address, so alerts are not repeated.</li>
+
+</ul></div>
+</section>
+
+<section>
+<h2>What we don’t save</h2>
+<div>
+<p>The bot receives messages in channels it can see and in its DMs to detect commands. It does not save message history.</p>
+<p>Wallet lookup results stay temporarily in memory for page turning and are cleared on restart. Announcement text and attachments are passed to the chosen channel and not saved by the bot. Error logs may include technical details of a failed command.</p>
+</div>
+</section>
+
+<section>
+<h2>Why we use it</h2>
+<div><p>Only to run the bot’s features: saved addresses, wallet lookups, transaction alerts, announcements and permission checks. We do not sell data or use it for advertising.</p></div>
+</section>
+
+<section>
+<h2>Who receives data</h2>
+<div>
+<ul>
+<li><strong>BlockCypher</strong> receives wallet addresses and transaction IDs to return blockchain data.</li>
+<li><strong>CoinGecko</strong> receives coin names to return prices.</li>
+<li><strong>Fluxer</strong> carries all messages to and from the bot.</li>
+<li>Our <strong>hosting provider</strong> stores the bot’s data and logs.</li>
+</ul>
+<p>Each of these services has its own privacy policy.</p>
+</div>
+</section>
+
+<section>
+<h2>Who can see saved addresses</h2>
+<div><p>Addresses saved in a community can be viewed by its members who use the bot. Addresses saved in a DM are available only to you through the bot. The bot operator can access all stored data.</p></div>
+</section>
+
+<section>
+<h2>Keeping and deleting</h2>
+<div>
+<p>Stored data is kept until it is removed. Use <code>/addy remove &lt;name&gt;</code> to delete a saved address and its watcher. Admins can stop a watcher with <code>/watch remove &lt;name&gt;</code>.</p>
+<p>Use <code>/mydata</code> to receive a copy of your saved addresses by DM. You can ask the bot operator to delete your data, and the bot will try to DM you once it is done.</p>
+<p>Alert records, and data from communities that have removed the bot, are not deleted automatically. Contact us to have any of your data deleted.</p>
+</div>
+</section>
+
+<section>
+<h2>Security and changes</h2>
+<div><p>No system is completely secure. Changes to this policy will be posted on this page with a new date.</p></div>
+</section>
+
+<section>
+<h2>Contact us</h2>
+<div><p>Join our support server: <a href="https://fluxer.gg/7RwwWmx7" target="_blank" rel="noopener">https://fluxer.gg/7RwwWmx7</a></p></div>
+</section>
+</main>
+
+<footer><div class="wrap">CENKO, bot ID 1586680547562762240</div></footer>
+</body>
+</html>
